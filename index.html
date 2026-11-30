@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ECOGIS GEOMATIC S.A.S. | Consultoría en geomática, SIG, topografía y drones en Colombia</title>
+<meta name="description" content="Consultoría en geomática en Colombia: adquisición de datos geoespaciales (topografía, drones, LiDAR), bases de datos espaciales, geoportales y consultoría territorial.">
+<meta name="theme-color" content="#2338d8">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:site_name" content="ECOGIS GEOMATIC S.A.S.">
+<meta property="og:title" content="ECOGIS GEOMATIC S.A.S. | Consultoría en geomática en Colombia">
+<meta property="og:description" content="Soluciones geomáticas precisas para decidir mejor sobre el territorio: datos geoespaciales, bases de datos, geoportales y consultoría.">
+<meta property="og:image" content="images/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script src="assets/js/config.js"></script>
+<script>
+document.documentElement.classList.add('js');
+/* Enlaces públicos del portal (compartir, encuestas, firmas, PQRS, empleo, recuperar clave): si llegan a la raíz del sitio, se reenvían al portal. */
+(function () {
+  var q = location.search, h = location.hash;
+  if (/[?&](s|encuesta|firma|pqrs|empleo)(=|&|$)/.test(q) || /access_token|type=recovery|error_description/.test(h)) {
+    location.replace(((window.ECOGIS && ECOGIS.portalUrl) || 'https://ecogisgeomaticdocumental.vercel.app/') + q + h);
+  }
+})();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"ECOGIS GEOMATIC S.A.S.","description":"Consultoría en geomática: adquisición de datos geoespaciales, bases de datos espaciales, infraestructura de datos espaciales y consultoría territorial.","email":"ecogisgeomatic@gmail.com","telephone":"+573123257225","areaServed":"CO","sameAs":["https://www.instagram.com/ecogisgeomaticsas/","https://www.facebook.com/profile.php?id=61592551063734"]}
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-lock" viewBox="0 0 24 24"><path d="M6 11h12v9H6zM9 11V8a3 3 0 0 1 6 0v3"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 7l8 6 8-6"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11zM12 7.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5zM3 13l9 5 9-5M3 17.5l9 5 9-5"/></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol><symbol id="i-topo" viewBox="0 0 24 24"><path d="M3 19l6-10 4 6 3-4 5 8zM3 22h18"/></symbol><symbol id="i-drone" viewBox="0 0 24 24"><path d="M12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5.5 5.5l5 5M18.5 5.5l-5 5M5.5 18.5l5-5M18.5 18.5l-5-5M3 4h5M16 4h5M3 20h5M16 20h5"/></symbol><symbol id="i-radar" viewBox="0 0 24 24"><path d="M12 11.2a.8.8 0 1 0 0 1.6.8.8 0 0 0 0-1.6zM12 3a9 9 0 1 0 9 9M12 7a5 5 0 1 0 5 5M12 12l6-6"/></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/></symbol><symbol id="i-briefcase" viewBox="0 0 24 24"><path d="M3 8h18v11H3zM9 8V5h6v3M3 13h18"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19a2 2 0 0 1 2-2h13"/></symbol><symbol id="i-crosshair" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></symbol><symbol id="i-okc" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM8 12l3 3 5-6"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M7 3h8l4 4v14H7zM15 3v4h4M10 12h6M10 16h6"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2 20c0-3.5 3-6 7-6s7 2.5 7 6M17 5a3 3 0 0 1 0 6M18 14c2.5.5 4 2.5 4 6"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></symbol><symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></symbol><symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16zM14 6l3 3"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol><symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3zM9 8.5c0 3.5 2.5 6 6 6l1-1.5-2-1-1 .7a4 4 0 0 1-1.9-1.9l.7-1-1-2z"/></symbol><symbol id="i-ig" viewBox="0 0 24 24"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM17.5 6.5h.01"/></symbol><symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8z"/></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol><symbol id="i-cal" viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></symbol><symbol id="i-db" viewBox="0 0 24 24"><path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol><symbol id="i-server" viewBox="0 0 24 24"><path d="M4 4h16v6H4zM4 14h16v6H4zM8 7h.01M8 17h.01"/></symbol><symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M4 12h16"/></symbol><symbol id="i-flow" viewBox="0 0 24 24"><path d="M4 5h6v5H4zM14 14h6v5h-6zM10 7.5h2a3 3 0 0 1 3 3V14"/></symbol><symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M7 8h10v4a5 5 0 0 1-10 0zM12 17v4"/></symbol><symbol id="i-dashboard" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 10h7v10h-7zM4 13h7v7H4z"/></symbol><symbol id="i-chev-l" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol><symbol id="i-chev-r" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol><symbol id="i-chev-d" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></symbol></defs></svg>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<div class="topbar">
+  <div class="container topbar-in">
+    <div class="tb-l"><a href="tel:+573123257225"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg> +57 312 325 7225</a><a href="mailto:ecogisgeomatic@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg> ecogisgeomatic@gmail.com</a></div>
+    <div class="tb-r">
+      <div class="tb-soc"><a href="https://wa.me/573123257225" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg></a><a href="https://www.instagram.com/ecogisgeomaticsas/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg></a><a href="https://www.facebook.com/profile.php?id=61592551063734" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ic" aria-hidden="true"><use href="#i-fb"/></svg></a></div>
+      <a class="tb-portal" href="https://ecogisgeomaticdocumental.vercel.app/" data-portal><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg> Portal corporativo</a>
+    </div>
+  </div>
+</div>
+<header class="site-header" id="top">
+  <div class="container nav">
+    <a class="brand" href="#inicio" aria-label="ECOGIS GEOMATIC S.A.S. — inicio"><img src="images/logo-principal.svg" alt="ECOGIS GEOMATIC S.A.S." width="96" height="38"></a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="#inicio" data-spy="inicio">Inicio</a><a href="#nosotros" data-spy="nosotros">Nosotros</a>
+      <div class="dd">
+        <button type="button" class="dd-btn" data-spy="servicios" aria-expanded="false" aria-haspopup="true" aria-controls="ddServ">Servicios <svg class="ic" aria-hidden="true"><use href="#i-chev-d"/></svg></button>
+        <div class="dd-menu" id="ddServ" role="menu" aria-label="Servicios"><button type="button" class="dd-item" data-svc="adquisicion" role="menuitem"><span class="chip-ic"><svg class="ic" aria-hidden="true"><use href="#i-scan"/></svg></span><span>Adquisición de datos geoespaciales<small>Topografía, drones, LiDAR y teledetección</small></span></button><button type="button" class="dd-item" data-svc="bases" role="menuitem"><span class="chip-ic"><svg class="ic" aria-hidden="true"><use href="#i-db"/></svg></span><span>Bases de datos geoespaciales<small>Modelamiento, geodatabases, QA/QC y ETL</small></span></button><button type="button" class="dd-item" data-svc="ide" role="menuitem"><span class="chip-ic"><svg class="ic" aria-hidden="true"><use href="#i-server"/></svg></span><span>IDE y geoservicios<small>Servicios OGC, servidores GIS y geoportales</small></span></button><button type="button" class="dd-item" data-svc="consultoria" role="menuitem"><span class="chip-ic"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></span><span>Consultoría y soporte territorial<small>Análisis espacial, catastro y cartografía</small></span></button><a class="dd-all" href="#servicios">Ver todo el portafolio <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+      </div>
+      <a href="#proceso" data-spy="proceso">Cómo trabajamos</a><a href="#portal" data-spy="portal">Portal</a><a href="#contacto" data-spy="contacto">Contacto</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary btn-sm" href="#contacto">Cotizar</a>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobilePanel">
+      <svg class="ic ic-menu" aria-hidden="true"><use href="#i-menu"/></svg><svg class="ic ic-close" aria-hidden="true"><use href="#i-close"/></svg>
+    </button>
+  </div>
+  <div class="mobile-panel" id="mobilePanel">
+    <a class="m-link" href="#inicio">Inicio</a><a class="m-link" href="#nosotros">Nosotros</a><a class="m-link" href="#servicios">Servicios</a><a class="m-sub" href="#servicios" data-svc="adquisicion">Adquisición de datos geoespaciales</a><a class="m-sub" href="#servicios" data-svc="bases">Bases de datos geoespaciales</a><a class="m-sub" href="#servicios" data-svc="ide">IDE y geoservicios</a><a class="m-sub" href="#servicios" data-svc="consultoria">Consultoría y soporte territorial</a><a class="m-link" href="#proceso">Cómo trabajamos</a><a class="m-link" href="#portal">Portal</a><a class="m-link" href="#contacto">Contacto</a>
+    <div class="m-actions"><a class="btn btn-ghost" href="https://ecogisgeomaticdocumental.vercel.app/" data-portal><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg> Portal corporativo</a><a class="btn btn-primary" href="#contacto">Solicitar cotización</a></div>
+  </div>
+  <div class="progress" aria-hidden="true"><i id="progress"></i></div>
+</header>
+
+<main id="contenido">
+
+<section class="hero" id="inicio" aria-roledescription="carrusel" aria-label="Destacados">
+  <div class="slides">
+    <div class="slide is-active" role="group" aria-roledescription="diapositiva" aria-label="1 de 4">
+      <img class="slide-img" src="images/hero/slide1-1600.webp" srcset="images/hero/slide1-800.webp 800w, images/hero/slide1-1600.webp 1600w" sizes="100vw" alt="Nube de puntos LiDAR de un terreno coloreada por elevación" width="1600" height="1000" fetchpriority="high" decoding="async" style="object-position:60% 50%">
+      <div class="slide-shade"></div>
+      <div class="container slide-in">
+        <span class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> Consultoría en geomática · Colombia</span>
+        <h1 class="hero-title"><span class="w"><span class="wi" style="--i:0">Tecnología</span></span> <span class="w"><span class="wi" style="--i:1">geoespacial</span></span> <span class="w"><span class="wi" style="--i:2">para</span></span> <span class="w"><span class="wi em" style="--i:3">decidir</span></span> <span class="w"><span class="wi em" style="--i:4">mejor</span></span> <span class="w"><span class="wi" style="--i:5">sobre</span></span> <span class="w"><span class="wi" style="--i:6">el</span></span> <span class="w"><span class="wi" style="--i:7">territorio</span></span></h1>
+        <p class="lead">Capturamos, organizamos, publicamos y analizamos información geográfica para entidades públicas, empresas privadas y personas naturales.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#contacto">Solicitar asesoría <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-outline-light" href="#servicios">Ver servicios</a>
+        </div>
+      </div>
+    </div>
+    <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 4" aria-hidden="true" inert>
+      <img class="slide-img" src="images/hero/slide2-1600.webp" srcset="images/hero/slide2-800.webp 800w, images/hero/slide2-1600.webp 1600w" sizes="100vw" alt="Capas de una geodatabase apiladas: predios, vías, hidrografía y ortofoto" width="1600" height="1000" loading="lazy" decoding="async" style="object-position:60% 50%">
+      <div class="slide-shade"></div>
+      <div class="container slide-in">
+        <span class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-db"/></svg> Bases de datos y gobernanza</span>
+        <h2 class="hero-title"><span class="w"><span class="wi" style="--i:0">Datos</span></span> <span class="w"><span class="wi" style="--i:1">geográficos</span></span> <span class="w"><span class="wi em" style="--i:2">íntegros,</span></span> <span class="w"><span class="wi" style="--i:3">ordenados</span></span> <span class="w"><span class="wi" style="--i:4">y</span></span> <span class="w"><span class="wi" style="--i:5">escalables</span></span></h2>
+        <p class="lead">Modelamiento, geodatabases corporativas y control de calidad topológico bajo estándares como LADM-COL.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#servicios" data-svc="bases">Ver bases de datos <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-outline-light" href="#contacto">Cotizar</a>
+        </div>
+      </div>
+    </div>
+    <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 4" aria-hidden="true" inert>
+      <img class="slide-img" src="images/hero/slide3-1600.webp" srcset="images/hero/slide3-800.webp 800w, images/hero/slide3-1600.webp 1600w" sizes="100vw" alt="Geoportal con capas, visor de mapa e indicadores" width="1600" height="1000" loading="lazy" decoding="async" style="object-position:60% 50%">
+      <div class="slide-shade"></div>
+      <div class="container slide-in">
+        <span class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-server"/></svg> IDE y geoservicios</span>
+        <h2 class="hero-title"><span class="w"><span class="wi" style="--i:0">Tu</span></span> <span class="w"><span class="wi" style="--i:1">información</span></span> <span class="w"><span class="wi" style="--i:2">geográfica,</span></span> <span class="w"><span class="wi em" style="--i:3">publicada</span></span> <span class="w"><span class="wi" style="--i:4">y</span></span> <span class="w"><span class="wi" style="--i:5">al</span></span> <span class="w"><span class="wi" style="--i:6">alcance</span></span> <span class="w"><span class="wi" style="--i:7">de</span></span> <span class="w"><span class="wi" style="--i:8">todos</span></span></h2>
+        <p class="lead">Geoservicios OGC, servidores GIS, geovisores y geoportales a la medida de tu organización.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#servicios" data-svc="ide">Ver geoservicios <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-outline-light" href="#contacto">Cotizar</a>
+        </div>
+      </div>
+    </div>
+    <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="4 de 4" aria-hidden="true" inert>
+      <img class="slide-img" src="images/hero/slide4-1600.webp" srcset="images/hero/slide4-800.webp 800w, images/hero/slide4-1600.webp 1600w" sizes="100vw" alt="Mapa de zonificación de riesgo con celdas hexagonales y gráficos" width="1600" height="1000" loading="lazy" decoding="async" style="object-position:60% 50%">
+      <div class="slide-shade"></div>
+      <div class="container slide-in">
+        <span class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg> Consultoría territorial</span>
+        <h2 class="hero-title"><span class="w"><span class="wi" style="--i:0">Decisiones</span></span> <span class="w"><span class="wi" style="--i:1">territoriales</span></span> <span class="w"><span class="wi" style="--i:2">respaldadas</span></span> <span class="w"><span class="wi" style="--i:3">por</span></span> <span class="w"><span class="wi em" style="--i:4">análisis</span></span> <span class="w"><span class="wi em" style="--i:5">espacial</span></span></h2>
+        <p class="lead">Análisis avanzado, gestión catastral, ordenamiento territorial y cartografía temática para tus proyectos.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#servicios" data-svc="consultoria">Ver consultoría <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-outline-light" href="#contacto">Cotizar</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-ui"><div class="container hero-ui-in">
+    <div class="hero-prog" role="group" aria-label="Elegir diapositiva"><button type="button" class="seg active" aria-label="Ir a la diapositiva 1"><i></i></button><button type="button" class="seg" aria-label="Ir a la diapositiva 2"><i></i></button><button type="button" class="seg" aria-label="Ir a la diapositiva 3"><i></i></button><button type="button" class="seg" aria-label="Ir a la diapositiva 4"><i></i></button></div>
+    <span class="hero-count" aria-hidden="true"><b id="hCur">01</b> / 04</span>
+    <div class="hero-arrows">
+      <button type="button" class="hbtn" id="hPrev" aria-label="Diapositiva anterior"><svg class="ic" aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+      <button type="button" class="hbtn" id="hPause" aria-label="Pausar rotación" aria-pressed="false"><span class="i-pause"><svg class="ic" aria-hidden="true"><use href="#i-pause"/></svg></span><span class="i-play"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg></span></button>
+      <button type="button" class="hbtn" id="hNext" aria-label="Diapositiva siguiente"><svg class="ic" aria-hidden="true"><use href="#i-chev-r"/></svg></button>
+    </div>
+  </div></div>
+</section>
+
+<section class="pillars" aria-label="Por qué Ecogis">
+  <div class="container pillars-grid">
+    <div class="pillar reveal"><span class="chip-ic"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></span><div><h3>Para quien lo necesite</h3><p>Entidades públicas, empresas privadas y personas naturales.</p></div></div>
+    <div class="pillar reveal" data-d="1"><span class="chip-ic"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></span><div><h3>Soluciones integrales</h3><p>De la captura en campo al análisis y la plataforma SIG.</p></div></div>
+    <div class="pillar reveal" data-d="2"><span class="chip-ic"><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg></span><div><h3>Propuesta técnica sin costo</h3><p>Metodología, cronograma y presupuesto antes de empezar.</p></div></div>
+    <div class="pillar reveal" data-d="3"><span class="chip-ic"><svg class="ic" aria-hidden="true"><use href="#i-okc"/></svg></span><div><h3>Entregables listos para usar</h3><p>Cartografía, informes técnicos y geodatabases.</p></div></div>
+  </div>
+</section>
+
+<section class="tech" aria-label="Tecnologías y fuentes">
+  <p class="tech-label">Tecnologías y fuentes con las que trabajamos</p>
+  <div class="marquee"><ul class="mq-track"><li>MAGNA-SIRGAS</li><li>GNSS RTK</li><li>LiDAR</li><li>QGIS</li><li>ArcGIS</li><li>PostGIS</li><li>GeoServer</li><li>MapServer</li><li>GeoNetwork</li><li>LADM-COL</li><li>OGC</li><li>ISO 19115</li><li>Power BI</li><li>Tableau</li></ul><ul class="mq-track" aria-hidden="true"><li>MAGNA-SIRGAS</li><li>GNSS RTK</li><li>LiDAR</li><li>QGIS</li><li>ArcGIS</li><li>PostGIS</li><li>GeoServer</li><li>MapServer</li><li>GeoNetwork</li><li>LADM-COL</li><li>OGC</li><li>ISO 19115</li><li>Power BI</li><li>Tableau</li></ul></div>
+</section>
+
+<section class="section about" id="nosotros">
+  <div class="container about-grid">
+    <div class="about-text">
+      <span class="eyebrow reveal">Nosotros</span>
+      <h2 class="h2 reveal" data-d="1">Consultoría en geomática hecha en Colombia</h2>
+      <p class="lead reveal" data-d="2">ECOGIS GEOMATIC S.A.S. integra sistemas de información geográfica, cartografía, topografía, drones, fotogrametría, teledetección y análisis espacial para apoyar la planificación, la gestión territorial y la toma de decisiones.</p>
+      <ul class="values reveal" data-d="3" aria-label="Valores">
+        <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Excelencia técnica y rigor científico</li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Innovación tecnológica constante</li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Compromiso con nuestros clientes</li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Sostenibilidad y responsabilidad territorial</li>
+      </ul>
+    </div>
+    <div class="mv">
+      <article class="mv-card reveal"><span class="mv-ic"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></span><div><h3>Nuestra misión</h3><p>Impulsar el desarrollo territorial mediante soluciones geoespaciales innovadoras y de alta calidad, integrando conocimiento científico, tecnología y experiencia profesional para generar información confiable que facilite la planificación, la gestión del territorio y la toma de decisiones estratégicas.</p></div></article>
+      <article class="mv-card reveal" data-d="1"><span class="mv-ic"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg></span><div><h3>Nuestra visión</h3><p>Ser una empresa líder en consultoría geoespacial en Colombia y Latinoamérica, reconocida por la excelencia técnica, la innovación y la confianza de nuestros clientes, contribuyendo al desarrollo sostenible mediante soluciones basadas en información geográfica.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section services" id="servicios">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow reveal">Servicios</span>
+      <h2 class="h2 reveal" data-d="1">Portafolio de servicios</h2>
+      <p class="lead reveal" data-d="2">Cuatro líneas que cubren todo el ciclo de la información geográfica: capturarla, organizarla, publicarla y convertirla en decisiones.</p>
+    </div>
+    <div class="svc-grid">
+      <button type="button" class="svc-card reveal" data-d="0" data-svc="adquisicion" aria-haspopup="dialog">
+        <div class="svc-media"><span class="svc-img"><img src="images/servicios/adquisicion-900.webp" srcset="images/servicios/adquisicion-480.webp 480w, images/servicios/adquisicion-900.webp 900w" sizes="(max-width:700px) 92vw, (max-width:1100px) 46vw, 560px" alt="Nube de puntos LiDAR de un terreno coloreada por elevación" width="900" height="563" loading="lazy" decoding="async"></span><span class="svc-badge"><svg class="ic" aria-hidden="true"><use href="#i-scan"/></svg></span><span class="svc-num">01</span></div>
+        <div class="svc-body"><h3>Adquisición de datos geoespaciales</h3><p>Captura de la realidad física del territorio mediante tecnologías de vanguardia y control geodésico riguroso.</p><ul class="svc-chips"><li>Topografía y geodesia</li><li>Drones (RPAS)</li><li>LiDAR</li><li>Teledetección</li></ul><span class="svc-more">Ver detalles <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+      </button>
+      <button type="button" class="svc-card reveal" data-d="1" data-svc="bases" aria-haspopup="dialog">
+        <div class="svc-media"><span class="svc-img"><img src="images/servicios/bases-900.webp" srcset="images/servicios/bases-480.webp 480w, images/servicios/bases-900.webp 900w" sizes="(max-width:700px) 92vw, (max-width:1100px) 46vw, 560px" alt="Capas de una geodatabase apiladas: predios, vías, hidrografía y ortofoto" width="900" height="563" loading="lazy" decoding="async"></span><span class="svc-badge"><svg class="ic" aria-hidden="true"><use href="#i-db"/></svg></span><span class="svc-num">02</span></div>
+        <div class="svc-body"><h3>Bases de datos geoespaciales</h3><p>Organización, estandarización y saneamiento de la información geográfica para garantizar su integridad y escalabilidad.</p><ul class="svc-chips"><li>Modelamiento LADM-COL</li><li>PostGIS y geodatabases</li><li>QA/QC topológico</li><li>ETL</li></ul><span class="svc-more">Ver detalles <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+      </button>
+      <button type="button" class="svc-card reveal" data-d="0" data-svc="ide" aria-haspopup="dialog">
+        <div class="svc-media"><span class="svc-img"><img src="images/servicios/ide-900.webp" srcset="images/servicios/ide-480.webp 480w, images/servicios/ide-900.webp 900w" sizes="(max-width:700px) 92vw, (max-width:1100px) 46vw, 560px" alt="Geoportal con capas, visor de mapa e indicadores" width="900" height="563" loading="lazy" decoding="async"></span><span class="svc-badge"><svg class="ic" aria-hidden="true"><use href="#i-server"/></svg></span><span class="svc-num">03</span></div>
+        <div class="svc-body"><h3>IDE y geoservicios</h3><p>Acceso seguro a la información geográfica a través de plataformas web bajo estándares internacionales.</p><ul class="svc-chips"><li>Servicios OGC</li><li>Servidores GIS</li><li>Geovisores y geoportales</li><li>Integración con BI</li></ul><span class="svc-more">Ver detalles <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+      </button>
+      <button type="button" class="svc-card reveal" data-d="1" data-svc="consultoria" aria-haspopup="dialog">
+        <div class="svc-media"><span class="svc-img"><img src="images/servicios/consultoria-900.webp" srcset="images/servicios/consultoria-480.webp 480w, images/servicios/consultoria-900.webp 900w" sizes="(max-width:700px) 92vw, (max-width:1100px) 46vw, 560px" alt="Mapa de zonificación de riesgo con celdas hexagonales y gráficos" width="900" height="563" loading="lazy" decoding="async"></span><span class="svc-badge"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></span><span class="svc-num">04</span></div>
+        <div class="svc-body"><h3>Consultoría y soporte territorial</h3><p>Acompañamiento técnico y gerencia de componentes geográficos en proyectos multidisciplinarios.</p><ul class="svc-chips"><li>Análisis espacial</li><li>Catastro y POT/PBOT/EOT</li><li>Cartografía temática</li><li>Outstaffing y capacitación</li></ul><span class="svc-more">Ver detalles <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+      </button>
+    </div>
+    <div class="train reveal">
+      <div class="train-media"><img src="images/servicios/capacitacion-900.webp" srcset="images/servicios/capacitacion-480.webp 480w, images/servicios/capacitacion-900.webp 900w" sizes="(max-width: 980px) 92vw, 560px" alt="Equipo recibiendo capacitación en sistemas de información geográfica" width="900" height="600" loading="lazy" decoding="async"></div>
+      <div class="train-body">
+        <span class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg> Outstaffing y capacitación</span>
+        <h3>Especialistas GIS y formación para tu equipo</h3>
+        <p>Provisión de especialistas GIS in-house o remotos y entrenamiento técnico personalizado para los equipos internos del cliente.</p>
+        <ul class="train-list"><li>Especialistas in-house</li><li>Especialistas remotos</li><li>Entrenamiento personalizado</li></ul>
+        <a class="btn btn-light" href="#contacto" data-service="Consultoría y soporte territorial">Solicitar acompañamiento <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats" aria-label="Datos de interés">
+  <div class="container">
+    <span class="eyebrow reveal">Datos de interés</span>
+    <div class="stats-grid">
+      <div class="stat reveal"><b><span class="num">4</span></b><span class="l">Líneas de servicio, de la captura a la gobernanza de datos</span></div>
+      <div class="stat reveal" data-d="1"><b><span class="num">6</span></b><span class="l">Etapas de trabajo, del diagnóstico al soporte</span></div>
+      <div class="stat reveal" data-d="2"><b><span class="num">5</span></b><span class="l">Estándares OGC publicados: WMS, WFS, WCS, WMTS y WPS</span></div>
+      <div class="stat reveal" data-d="3"><b><span class="num">3</span></b><span class="l">Motores espaciales: PostGIS, SQL Server Spatial y MySQL</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section process" id="proceso">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow reveal">Metodología</span>
+      <h2 class="h2 reveal" data-d="1">¿Cómo trabajamos?</h2>
+      <p class="lead reveal" data-d="2">Un proceso estructurado y transparente, desde el primer contacto hasta la entrega final.</p>
+    </div>
+    <ol class="steps">
+      <li class="step reveal" data-d="0"><span class="step-n">01</span><p class="step-k">Inicio</p><h3>Diagnóstico</h3><p>Reunión técnica para entender el proyecto, los alcances, la zona de estudio y los requerimientos.</p></li>
+      <li class="step reveal" data-d="1"><span class="step-n">02</span><p class="step-k">Planificación</p><h3>Propuesta técnica</h3><p>Elaboramos una propuesta con metodología, cronograma, entregables y presupuesto.</p></li>
+      <li class="step reveal" data-d="2"><span class="step-n">03</span><p class="step-k">Campo</p><h3>Captura de datos</h3><p>Trabajo de campo con drones, GNSS RTK y sensores remotos.</p></li>
+      <li class="step reveal" data-d="0"><span class="step-n">04</span><p class="step-k">Proceso</p><h3>Procesamiento</h3><p>Análisis y modelado de datos geoespaciales con software especializado.</p></li>
+      <li class="step reveal" data-d="1"><span class="step-n">05</span><p class="step-k">Entrega</p><h3>Productos finales</h3><p>Cartografía, informes técnicos, geodatabases y plataformas SIG según el requerimiento.</p></li>
+      <li class="step reveal" data-d="2"><span class="step-n">06</span><p class="step-k">Soporte</p><h3>Acompañamiento</h3><p>Soporte posterior a la entrega, capacitación al equipo y ajustes según tus necesidades.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section portal" id="portal">
+  <div class="container portal-grid">
+    <div>
+      <span class="eyebrow reveal"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg> Acceso corporativo</span>
+      <h2 class="h2 reveal" data-d="1">Portal Gerencia Ecogis Geomatic</h2>
+      <p class="lead reveal" data-d="2">El espacio de trabajo de nuestro equipo: documentos, proyectos, equipos, firmas y reportes de campo en un solo lugar.</p>
+      <ul class="portal-feats reveal" data-d="3">
+        <li><span class="pf-ic"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg></span><div><b>Sistema de Gestión Integral</b><span>Control documental, proyectos, equipos y gestión de riesgos.</span></div></li>
+        <li><span class="pf-ic"><svg class="ic" aria-hidden="true"><use href="#i-okc"/></svg></span><div><b>Trazabilidad y firma electrónica</b><span>Verificación SHA-256, aprobaciones y bitácora de actividad.</span></div></li>
+        <li><span class="pf-ic"><svg class="ic" aria-hidden="true"><use href="#i-crosshair"/></svg></span><div><b>Operación geomática en campo</b><span>Reportes georreferenciados con soporte sin conexión.</span></div></li>
+      </ul>
+      <div class="portal-cta reveal" data-d="3">
+        <a class="btn btn-primary" href="https://ecogisgeomaticdocumental.vercel.app/" data-portal><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg> Ingresar al portal</a>
+        <a class="btn btn-outline-light" href="https://ecogisgeomaticdocumental.vercel.app/?empleo=1" data-portal data-q="?empleo=1">Trabaja con nosotros</a>
+      </div>
+      <p class="portal-note"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg> Acceso exclusivo para personal autorizado.</p>
+    </div>
+    <div class="reveal" data-d="2">
+      <div class="win" aria-hidden="true">
+        <div class="win-bar"><i></i><i></i><i></i><span class="win-url"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg> Portal corporativo · Gerencia Ecogis Geomatic</span></div>
+        <div class="win-body">
+          <div class="win-side">
+            <img src="images/logo-principal.svg" alt="" width="66" height="26">
+            <div class="win-i on"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg> Inicio</div><div class="win-i"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg> Calendario</div>
+            <div class="win-t">Documentos</div><div class="win-i"><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg> Archivos</div><div class="win-i"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg> Destacados</div>
+            <div class="win-t">Misional</div><div class="win-i"><svg class="ic" aria-hidden="true"><use href="#i-briefcase"/></svg> Proyectos</div><div class="win-i"><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg> Tareas</div><div class="win-i"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> Reportes de campo</div><div class="win-i"><svg class="ic" aria-hidden="true"><use href="#i-pen"/></svg> Firmas electrónicas</div>
+          </div>
+          <div class="win-main">
+            <p class="win-hi">Buenos días</p><p class="win-sub">Resumen de tu espacio de trabajo</p>
+            <div class="win-kpis">
+              <div class="win-kpi"><div class="top"><b>6</b><span class="k-ic"><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg></span></div><span class="l">Tareas abiertas</span></div>
+              <div class="win-kpi"><div class="top"><b>2</b><span class="k-ic"><svg class="ic" aria-hidden="true"><use href="#i-okc"/></svg></span></div><span class="l">Aprobaciones pendientes</span></div>
+              <div class="win-kpi"><div class="top"><b>1</b><span class="k-ic"><svg class="ic" aria-hidden="true"><use href="#i-pen"/></svg></span></div><span class="l">Firmas pendientes</span></div>
+              <div class="win-kpi"><div class="top"><b>0</b><span class="k-ic"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg></span></div><span class="l">Reportes sin enviar</span></div>
+            </div>
+            <div class="win-cards">
+              <div class="win-card"><h4>Vencimientos próximos</h4>
+                <div class="win-row"><span>Calibración de equipo GNSS</span><span class="win-pill r">Vencido</span></div>
+                <div class="win-row"><span>Seguro de equipo UAV</span><span class="win-pill a">12 días</span></div>
+                <div class="win-row"><span>Revisión de procedimiento</span><span class="win-pill v">25 días</span></div></div>
+              <div class="win-card"><h4>Proyectos en ejecución</h4>
+                <div class="win-row"><span>Levantamiento catastral</span><span class="win-pill v">En curso</span></div>
+                <div class="win-row"><span>Ortomosaico municipal</span><span class="win-pill v">En curso</span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="win-cap">Vista ilustrativa del portal.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contacto">
+  <div class="container contact-grid">
+    <div>
+      <span class="eyebrow reveal">Contacto</span>
+      <h2 class="h2 reveal" data-d="1">Hablemos de tu proyecto</h2>
+      <p class="lead reveal" data-d="2">¿Tienes un proyecto territorial, ambiental o de infraestructura? Cuéntanos y te enviaremos una propuesta técnica sin costo.</p>
+      <div class="contact-list reveal" data-d="3">
+        <a href="tel:+573123257225"><span class="chip-ic"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span> +57 312 325 7225</a>
+        <a href="mailto:ecogisgeomatic@gmail.com"><span class="chip-ic"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></span> ecogisgeomatic@gmail.com</a>
+        <div><span class="chip-ic"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg></span> Colombia</div>
+      </div>
+      <div class="social reveal" data-d="3">
+        <a href="https://wa.me/573123257225" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg></a>
+        <a href="https://www.instagram.com/ecogisgeomaticsas/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg></a>
+        <a href="https://www.facebook.com/profile.php?id=61592551063734" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ic" aria-hidden="true"><use href="#i-fb"/></svg></a>
+      </div>
+    </div>
+    <form class="form reveal" data-d="2" id="quoteForm" novalidate>
+      <div class="form-row">
+        <div class="field"><label for="f-nombre">Nombre *</label><input id="f-nombre" name="nombre" type="text" autocomplete="name" placeholder="Tu nombre completo" required></div>
+        <div class="field"><label for="f-empresa">Empresa o entidad</label><input id="f-empresa" name="empresa" type="text" autocomplete="organization" placeholder="Nombre de la organización"></div>
+      </div>
+      <div class="form-row">
+        <div class="field"><label for="f-correo">Correo electrónico</label><input id="f-correo" name="correo" type="email" autocomplete="email" placeholder="nombre@empresa.com"></div>
+        <div class="field"><label for="f-tel">Teléfono o WhatsApp</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" placeholder="300 000 0000"></div>
+      </div>
+      <div class="field"><label for="f-servicio">Servicio de interés</label><select id="f-servicio" name="servicio"><option value="">Selecciona un servicio</option><option>Adquisición de datos geoespaciales</option><option>Bases de datos geoespaciales</option><option>IDE y geoservicios</option><option>Consultoría y soporte territorial</option><option>Otro</option></select></div>
+      <div class="field"><label for="f-msg">Cuéntanos sobre tu proyecto *</label><textarea id="f-msg" name="msg" placeholder="Zona geográfica, alcance y plazos estimados" required></textarea></div>
+      <div class="form-actions">
+        <button class="btn btn-primary" type="button" data-send="wa"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg> Enviar por WhatsApp</button>
+        <button class="btn btn-ghost" type="button" data-send="mail"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg> Enviar por correo</button>
+      </div>
+      <p class="form-msg" id="formMsg" role="alert" aria-live="polite"></p>
+      <p class="form-note">Usaremos tus datos únicamente para responder tu solicitud, conforme a la Ley 1581 de 2012. Puedes pedir su actualización o eliminación cuando quieras.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="images/logo-negativo.svg" alt="ECOGIS GEOMATIC S.A.S." width="101" height="40" loading="lazy">
+        <p>Soluciones geomáticas precisas para decidir mejor sobre el territorio.</p>
+      </div>
+      <div class="footer-col"><h4>Servicios</h4><a href="#servicios">Adquisición de datos geoespaciales</a><a href="#servicios">Bases de datos geoespaciales</a><a href="#servicios">IDE y geoservicios</a><a href="#servicios">Consultoría y soporte territorial</a></div>
+      <div class="footer-col"><h4>Empresa</h4><a href="#nosotros">Nosotros</a><a href="#proceso">Cómo trabajamos</a><a href="https://ecogisgeomaticdocumental.vercel.app/" data-portal>Portal corporativo</a><a href="https://ecogisgeomaticdocumental.vercel.app/?empleo=1" data-portal data-q="?empleo=1">Trabaja con nosotros</a><a href="https://ecogisgeomaticdocumental.vercel.app/?pqrs=1" data-portal data-q="?pqrs=1">Peticiones, quejas y reclamos</a></div>
+      <div class="footer-col"><h4>Contacto</h4><a href="tel:+573123257225">+57 312 325 7225</a><a href="mailto:ecogisgeomatic@gmail.com">ecogisgeomatic@gmail.com</a><a href="https://wa.me/573123257225" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.instagram.com/ecogisgeomaticsas/" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+    <div class="footer-bottom"><p>© <span id="year">2026</span> ECOGIS GEOMATIC S.A.S. Todos los derechos reservados.</p><a href="#top">Volver arriba ↑</a></div>
+  </div>
+</footer>
+
+<div class="rail" aria-label="Accesos rápidos">
+  <a class="r-wa" href="https://wa.me/573123257225?text=Hola%20ECOGIS%20GEOMATIC%20S.A.S.%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><span class="lbl">WhatsApp</span><span class="ri"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg></span></a>
+  <a class="r-portal" href="https://ecogisgeomaticdocumental.vercel.app/" data-portal aria-label="Portal corporativo"><span class="lbl">Portal corporativo</span><span class="ri"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg></span></a>
+  <a class="r-pqrs" href="https://ecogisgeomaticdocumental.vercel.app/?pqrs=1" data-portal data-q="?pqrs=1" aria-label="Peticiones, quejas y reclamos"><span class="lbl">PQRS</span><span class="ri"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></span></a>
+</div>
+
+<dialog class="svc-dialog" id="svcDialog" aria-labelledby="svcTitle">
+  <div class="svc-box">
+    <button class="svc-close" type="button" aria-label="Cerrar" data-close><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="dlg-media"><img id="svcImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" alt="" width="900" height="600"></div>
+    <div class="dlg-body">
+      <span class="eyebrow" id="svcLabel"></span>
+      <h3 id="svcTitle"></h3>
+      <p id="svcDesc"></p>
+      <div class="feat-grid" id="svcFeats"></div>
+      <div class="deliver" id="svcDel" hidden><b>Entregables clave</b><p></p></div>
+      <a class="btn btn-primary" href="#contacto" id="svcCta" data-service="">Solicitar cotización <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</dialog>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
